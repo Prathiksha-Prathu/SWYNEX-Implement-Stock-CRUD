@@ -1,0 +1,4 @@
+T01: PASS - Create, read, update and delete completed successfully.
+T02: PASS - Rejected empty input: Input must be a non-empty object.
+T03: PASS - Rejected negative quantity: quantity cannot be negative.
+All 3 validation tests passed.

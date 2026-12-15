@@ -1,0 +1,25 @@
+record_id,sku,name,quantity,reorder_level,role
+1,SKU-001,Sample B,9,6,owner
+2,SKU-002,Sample B,4,10,owner
+3,SKU-003,Sample C,8,10,requester
+4,SKU-004,Sample C,9,6,requester
+5,SKU-005,Sample A,11,10,agent
+6,SKU-006,Sample C,8,9,agent
+7,SKU-007,Sample C,1,10,agent
+8,SKU-008,Sample B,8,9,owner
+9,SKU-001,Sample A,12,6,agent
+10,SKU-002,Sample A,10,9,agent
+11,SKU-003,Sample A,10,4,agent
+12,SKU-004,Sample C,4,10,requester
+13,SKU-005,Sample A,5,7,agent
+14,SKU-006,Sample B,11,6,requester
+15,SKU-007,Sample A,10,8,requester
+16,SKU-008,Sample B,12,10,agent
+17,SKU-001,Sample A,3,9,requester
+18,SKU-002,Sample C,1,4,owner
+19,SKU-003,Sample C,11,3,agent
+20,SKU-004,Sample B,6,7,owner
+21,SKU-005,Sample A,7,8,requester
+22,SKU-006,Sample A,7,3,agent
+23,SKU-007,Sample B,5,3,requester
+24,SKU-008,Sample A,4,8,owner

@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input – create, read, update and delete a stock record",A valid record is created and retrieved; update changes quantity; delete removes the record.,"Create, read, update and delete completed successfully.",PASS,See test-results.txt (T01)
+T02,Missing or empty input,Empty input is rejected with a validation error.,Rejected empty input: Input must be a non-empty object.,PASS,See test-results.txt (T02)
+T03,Constraint violation – negative quantity,A record with quantity below zero is rejected.,Rejected negative quantity: quantity cannot be negative.,PASS,See test-results.txt (T03)
